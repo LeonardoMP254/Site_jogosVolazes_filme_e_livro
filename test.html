@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Quiz Difícil - Jogos Vorazes</title>
+<link rel="stylesheet" href="style3.css">
+</head>
+
+<body>
+
+<h1>🔥 Quiz Difícil - Jogos Vorazes 🔥</h1>
+
+<div class="quiz">
+
+<form id="quizForm">
+
+<div class="pergunta">
+<p>1. Qual é o nome da irmã de Katniss?</p>
+<label><input type="radio" name="p1" value="certo"> Primrose</label>
+<label><input type="radio" name="p1" value="errado"> Annie</label>
+<label><input type="radio" name="p1" value="errado"> Clove</label>
+<label><input type="radio" name="p1" value="errado"> Madge</label>
+</div>
+
+<div class="pergunta">
+<p>2. Quem é o mentor de Katniss e Peeta?</p>
+<label><input type="radio" name="p2" value="errado"> Effie</label>
+<label><input type="radio" name="p2" value="certo"> Haymitch</label>
+<label><input type="radio" name="p2" value="errado"> Snow</label>
+<label><input type="radio" name="p2" value="errado"> Seneca</label>
+</div>
+
+<div class="pergunta">
+<p>3. Qual era o símbolo do broche que Katniss usa?</p>
+<label><input type="radio" name="p3" value="errado"> Águia</label>
+<label><input type="radio" name="p3" value="certo"> Tordo (Mockingjay)</label>
+<label><input type="radio" name="p3" value="errado"> Falcão</label>
+<label><input type="radio" name="p3" value="errado"> Corvo</label>
+</div>
+
+<div class="pergunta">
+<p>4. Qual distrito Rue pertence?</p>
+<label><input type="radio" name="p4" value="errado"> Distrito 7</label>
+<label><input type="radio" name="p4" value="errado"> Distrito 8</label>
+<label><input type="radio" name="p4" value="certo"> Distrito 11</label>
+<label><input type="radio" name="p4" value="errado"> Distrito 3</label>
+</div>
+
+<div class="pergunta">
+<p>5. Quem controla a arena dos jogos?</p>
+<label><input type="radio" name="p5" value="errado"> Tributos</label>
+<label><input type="radio" name="p5" value="certo"> Idealizadores (Gamemakers)</label>
+<label><input type="radio" name="p5" value="errado"> Mentores</label>
+<label><input type="radio" name="p5" value="errado"> Patrocinadores</label>
+</div>
+
+<div class="pergunta">
+<p>6. Qual fruta venenosa aparece no final?</p>
+<label><input type="radio" name="p6" value="errado"> Maçã negra</label>
+<label><input type="radio" name="p6" value="certo"> Amoras venenosas</label>
+<label><input type="radio" name="p6" value="errado"> Uvas roxas</label>
+<label><input type="radio" name="p6" value="errado"> Cerejas vermelhas</label>
+</div>
+
+<div class="pergunta">
+<p>7. Qual era a profissão do pai de Katniss?</p>
+<label><input type="radio" name="p7" value="errado"> Lenhador</label>
+<label><input type="radio" name="p7" value="certo"> Mineiro</label>
+<label><input type="radio" name="p7" value="errado"> Ferreiro</label>
+<label><input type="radio" name="p7" value="errado"> Soldado</label>
+</div>
+
+<div class="pergunta">
+<p>8. Quem é o estilista que cria o traje de Katniss?</p>
+<label><input type="radio" name="p8" value="certo"> Cinna</label>
+<label><input type="radio" name="p8" value="errado"> Seneca</label>
+<label><input type="radio" name="p8" value="errado"> Caesar</label>
+<label><input type="radio" name="p8" value="errado"> Plutarch</label>
+</div>
+
+<div class="pergunta">
+<p>9. Qual é o nome do melhor amigo de Katniss?</p>
+<label><input type="radio" name="p9" value="certo"> Gale</label>
+<label><input type="radio" name="p9" value="errado"> Finnick</label>
+<label><input type="radio" name="p9" value="errado"> Beetee</label>
+<label><input type="radio" name="p9" value="errado"> Cato</label>
+</div>
+
+<div class="pergunta">
+<p>10. Quem é o principal vilão governante de Panem?</p>
+<label><input type="radio" name="p10" value="errado"> Crane</label>
+<label><input type="radio" name="p10" value="errado"> Haymitch</label>
+<label><input type="radio" name="p10" value="certo"> Presidente Snow</label>
+<label><input type="radio" name="p10" value="errado"> Plutarch</label>
+</div>
+
+<button type="button" onclick="verificar()">Ver Resultado</button>
+<a href="index.html"><button type="button">volta</button></a>
+
+</form>
+
+<p id="resultado"></p>
+
+</div>
+
+<script>
+
+function verificar(){
+
+let pontos = 0;
+
+let respostas = document.querySelectorAll("input[value='certo']:checked");
+
+pontos = respostas.length;
+
+let texto = "Você acertou " + pontos + " de 10 perguntas.";
+
+if(pontos == 10){
+texto += "<br>🏆 Você é um verdadeiro vencedor dos Jogos!";
+}
+else if(pontos >= 7){
+texto += "<br>🔥 Você sobreviveria bastante tempo na arena!";
+}
+else{
+texto += "<br>⚠️ Talvez precise treinar mais antes dos Jogos...";
+}
+
+document.getElementById("resultado").innerHTML = texto;
+
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,107 @@
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: url("https://i.pinimg.com/originals/1f/24/cd/1f24cd9389571912c1e71cada2ea7e5d.gif") no-repeat center center;
+    background-size: cover;
+    background-position: center;
+    background-color: black;
+    overflow-x: hidden;
+}
+
+/* MENU */
+
+nav{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background-color:rgba(12, 14, 7, 0.468);
+    padding:10px 50px;
+}
+
+
+.banner h1, h2, h3{
+font-size:35px;
+color:white;
+
+text-shadow:
+3px 3px 0 red,
+-1px -1px 0 red,
+1px -1px 0 red,
+-1px 1px 0 red;
+}
+
+.banner h1{
+font-size:50px;
+color:white;
+}
+p{
+    color: white;
+    text-align: justify;
+}
+.logo{
+    width:70px;
+}
+
+/* LISTA MENU */
+
+.menu-lista{
+    display:flex;
+    list-style:none;
+    gap:40px;
+    margin:0;
+    padding:0;
+}
+
+.menu-lista li{
+    color:white;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.menu-lista li:hover{
+    color:red;
+}
+
+
+.flecha {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 600px;
+    height: 400px;
+    background: url("075f94d2aad95c5ffb71faa31251295c-decoracao-de-flecha-fina.webp") no-repeat;
+    background-size: contain;
+    animation: voar 2.4s linear forwards;
+}
+
+a{
+     text-decoration: none;
+}
+
+@keyframes voar {
+    to {
+        left: 90%;
+    }
+}
+
+/* CONTEUDO */
+
+main{
+     background-color: rgba(0, 0, 0, 0.7); /* 70% opaco */
+    display: flex;
+    flex-direction: column;
+    padding:200px;
+    padding-top: 0px;
+    scroll-padding-block-end: 0px;
+}
+
+/* RODAPÉ */
+
+footer{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background-color:rgb(12,14,7);
+    color:white;
+    padding:15px;
+}

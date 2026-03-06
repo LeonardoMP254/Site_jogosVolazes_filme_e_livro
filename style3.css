@@ -1,0 +1,60 @@
+
+
+body{
+    background:url(https://images.virgula.me/2015/02/jennifer-lawrence-hunger-games-passes-500m-mark.gif)no-repeat;
+    background-size: cover;
+    background-position: center;
+    color:white;
+    font-family:Arial;
+    text-align:center;
+}
+
+.quiz{
+    width:600px;
+    margin:auto;
+    background:#1c1c1c89;
+    padding:25px;
+    border-radius:10px;
+}
+
+h1{
+font-size:35px;
+color:white;
+
+text-shadow:
+3px 3px 0 red,
+-1px -1px 0 red,
+1px -1px 0 red,
+-1px 1px 0 red;
+}
+
+
+.pergunta{
+    margin-top:25px;
+    text-align:left;
+}
+
+label{
+    display:block;
+    margin:4px;
+}
+
+button{
+    margin-top:25px;
+    padding:12px 25px;
+    font-size:16px;
+    background:#ff9900;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ff7700;
+}
+
+#resultado{
+    margin-top:25px;
+    font-size:22px;
+}
+
